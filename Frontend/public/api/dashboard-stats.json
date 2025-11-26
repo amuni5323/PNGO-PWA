@@ -1,0 +1,9 @@
+{
+  "materialUsers": 3200000,
+  "humanUsers": 1254,
+  "incidentTypes": {
+    "infrastructureDamage": 45,
+    "supplyChainDestruction": 30,
+    "medicalEmergency": 25
+  }
+}
